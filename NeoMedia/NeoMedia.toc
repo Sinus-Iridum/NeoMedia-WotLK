@@ -1,0 +1,15 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/NeoMedia-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: NeoMedia
+## Notes: Modern fonts and restrained UI textures for World of Warcraft 3.3.5a via LibSharedMedia-3.0.
+## Author: Sinus_Iridum
+## Version: 1.02.001
+## X-Maintainer: Sinus_Iridum
+## X-NeoMediaBuild: WotLK 3.3.5a v1.02.001
+## OptionalDeps: LibSharedMedia-3.0
+
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibSharedMedia-3.0.lua
+NeoMedia.lua

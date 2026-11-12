@@ -1,0 +1,31 @@
+NeoMedia Credits / Provenance
+=============================
+
+NeoMedia is maintained by Sinus_Iridum for World of Warcraft 3.3.5a.
+
+Fonts included in this build were selected from redistributable font families found in the supplied media packs. The original font family names are preserved and their license texts are included under LICENSES/.
+
+Source projects reviewed during NeoMedia development include:
+- Kringels MediaTags (!KMediaTags)
+- SukiFonts
+- SharedMedia Fonts Mono
+- SharedMedia / SharedMediaRetail
+- SharedMediaAdditionalFonts
+- MerfinPlus
+- SharedMediaBasic
+- SharedMedia_Noto
+- SharedMedia_Slizzed
+- SharedMedia_ACE
+- ElvUI
+- ElvUI WindTools
+- EltreumUI / Eltruism
+- LuckyoneUI
+- BenikUI
+
+The statusbar/background/border artwork in this build is original NeoMedia artwork generated specifically for this addon. Restricted or unclear third-party textures are not redistributed here merely because their source addons were available for inspection.
+
+Naming policy
+-------------
+NeoMedia does not replace an existing LibSharedMedia name. User-facing names are registered as:
+    (NeoMedia) <Original Name>
+This allows legacy media with the same underlying name to coexist.

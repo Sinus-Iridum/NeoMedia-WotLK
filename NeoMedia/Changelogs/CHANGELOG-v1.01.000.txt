@@ -1,0 +1,5 @@
+NeoMedia v1.01.000
+
+- 53 modern font registrations.
+- 64 original NeoMedia statusbar textures.
+- 16 original NeoMedia background textures.
